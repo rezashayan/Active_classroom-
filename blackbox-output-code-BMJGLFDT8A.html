@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Active Classroom - EdTech Platform</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: white;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid #ddd;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header img.logo {
+      width: 50px;
+      height: 50px;
+      margin-right: 15px;
+    }
+    header h1 {
+      font-size: 24px;
+      color: #000;
+      font-weight: bold;
+    }
+    header h1 .active {
+      color: #d22b2b;
+      font-style: italic;
+      margin-right: 5px;
+    }
+    nav {
+      margin-left: auto;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin-left: 25px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #d22b2b;
+    }
+    main {
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      border-bottom: 3px solid #d22b2b;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    p.lead {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 30px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 8px 15px rgb(0 0 0 / 0.1);
+      object-fit: cover;
+      max-height: 300px;
+    }
+    .course-info {
+      background: #fff3f3;
+      border: 1px solid #d22b2b;
+      padding: 20px;
+      border-radius: 8px;
+      color: #d22b2b;
+      font-weight: 700;
+      margin-bottom: 40px;
+      font-size: 18px;
+    }
+    .contact-info {
+      margin-top: 40px;
+      background: #fff;
+      border-radius: 8px;
+      padding: 15px 20px;
+      border: 1px solid #ddd;
+      font-weight: 600;
+      font-size: 17px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+    /* Responsive text center */
+    @media (max-width: 600px) {
+      header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      nav {
+        margin-top: 10px;
+        margin-left: 0;
+      }
+      nav a {
+        margin-left: 15px;
+        margin-right: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJYAAACWCAIAAADH7KwAAAAACXBIWXMAAAsTAAALEwEAmpwYAAABYklEQVR4nO3UsQ3CMBBAUWIBvdTrNBmsMG0XvSi5Dh9FsGDsJYA8pby2XofN+HcILEzUasyEXrNsbdWUCq6v7MJQ6ihwGh0OjMHB5v57YrahTmReIrEDYkroRHJErMRHISrMEbfym+wIhCxM2K5MrppTpLx4MAUotTAMhpVNmqXmpI4kECkqAMxpUFKwlQoJIPJKpXn9PRZPWnri/Nsn1oa3ZTMi6bT+FiOJxqKmE/0Tb2VRjJWk+qG1HMdhJuk4ahZ5AkwGghamq0d1aURuQNMBoHp7EyjpbEMAiLErOGd2e2sck3q5O2puMgAr7O0Q2Co9H4SoV6CwFRfGfDrUBjHWBVxM2C5Dr6ajELzFZvInCAlTpEznqPhFEjOS2kWJ1AkwGgaemnBO9g48zLfMBoblYQ9/fh8yRgZXKdg6LrzQAAAABJRU5ErkJggg==" alt="Active Classroom Logo" class="logo" />
+    <h1><span class="active">Active</span>Classroom</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Active Classroom</h2>
+      <p class="lead">
+        Welcome to Active Classroom, your innovative EdTech platform dedicated to creating engaging and dynamic learning experiences. We empower students and educators to connect, collaborate, and grow together.
+      </p>
+      <div class="gallery">
+        <img src="https://i.imgur.com/TcaDanX.jpg" alt="Outdoor Group of Students" />
+        <img src="https://i.imgur.com/VNx0DPR.jpg" alt="Indoor Classroom Group" />
+      </div>
+    </section>
+
+    <section id="courses">
+      <h2>Our Courses</h2>
+
+      <div class="course-info">
+        Course Price: <strong>500 Taka</strong><br />
+        Available for SSC 27 and SSC 28 students.<br />
+        Teacher: <strong>Al Hasib Sorder</strong>
+      </div>
+
+      <p>Explore a wide range of interactive courses designed to enhance knowledge and skills across various subjects. Stay tuned for updates as we expand our offerings!</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>For more information or inquiries, please contact us via:</p>
+
+      <div class="contact-info">
+        Mobile Number: <a href="tel:+8801832641200" style="color:#d22b2b; text-decoration:none;">+8801832641200</a>
+      </div>
+
+      <form>
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required style="width: 100%; padding: 8px; margin-bottom: 15px;" />
+        
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; margin-bottom: 15px;" />
+        
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 8px; margin-bottom: 15px;"></textarea>
+        
+        <button type="submit" style="padding: 10px 20px; background: #d22b2b; color: white; border: none; cursor: pointer;">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2024 Active Classroom. All rights reserved.
+  </footer>
+</body>
+</html>
